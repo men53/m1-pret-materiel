@@ -1,14 +1,14 @@
 # Journal de la séance 1 : HTML, CSS et Bootstrap
 
-|                          |                                          |
-| :----------------------- | :--------------------------------------- |
-| **Numéro ETU**           | ETU002204                                |
-| **Nom et prénom**        | RASAMIMANANA Mendrika Malala             |
-| **Date**                 | 21/12/2026                               |
-| **Durée réelle**         |                                          |
-| **Dépôt public**         |                                          |
-| **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md` |
-| **Dernier commit**       |                                          |
+|                          |                                           |
+| :----------------------- | :---------------------------------------- |
+| **Numéro ETU**           | ETU002204                                 |
+| **Nom et prénom**        | RASAMIMANANA Mendrika Malala              |
+| **Date**                 | 21/12/2026                                |
+| **Durée réelle**         |                                           |
+| **Dépôt public**         | git@github.com:men53/m1-pret-materiel.git |
+| **Chemin de ce journal** | `journal/seance-01/journal-seance-01.md`  |
+| **Dernier commit**       |                                           |
 
 ---
 
@@ -30,14 +30,14 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 Une ligne par étape, remplie pendant le travail.
 
-| Heure | Partie | Actions réalisées    | Difficulté rencontrée                               | Solution trouvée     |
-| :---- | :----- | :------------------- | :-------------------------------------------------- | :------------------- |
-| 23:36 | 1      | Remplisage des trous | Na pas pu repondre a la question du "meta viewport" | Recherche sur google |
-|       | 2      |                      |                                                     |                      |
-|       | 3      |                      |                                                     |                      |
-|       | 4      |                      |                                                     |                      |
-|       | 5      |                      |                                                     |                      |
-|       | 6      |                      |                                                     |                      |
+| Heure | Partie | Actions réalisées                   | Difficulté rencontrée                               | Solution trouvée     |
+| :---- | :----- | :---------------------------------- | :-------------------------------------------------- | :------------------- |
+| 23:36 | 1      | Remplisage des trous                | Na pas pu repondre a la question du "meta viewport" | Recherche sur google |
+| 24:02 | 2      | Creation et corection du formulaire |                                                     |                      |
+|       | 3      |                                     |                                                     |                      |
+|       | 4      |                                     |                                                     |                      |
+|       | 5      |                                     |                                                     |                      |
+|       | 6      |                                     |                                                     |                      |
 
 ### Questions posées par le TP
 
@@ -48,7 +48,8 @@ Une ligne par étape, remplie pendant le travail.
 
 **Partie 2 : quelle différence entre `id` et `name` ? Laquelle servira à PHP ?**
 
-> Réponse :
+> Réponse :Le `id` sert a identifier un element par exemple pour du css et `name` sert nommer une valeur.
+> `name` servira sur php.
 
 **Partie 4 : à quelle largeur la navigation se replie-t-elle ? Quelle classe commande ce seuil ?**
 

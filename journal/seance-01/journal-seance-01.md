@@ -37,8 +37,8 @@ Une ligne par étape, remplie pendant le travail.
 | 9:00  | 3      | Habillage du navBar                   | Familiarisation avec Bootstrap                      | Lire la documentation et video sur Youtube |
 | 9:30  | 4      | Mise en page et Habillage de la table |                                                     |                                            |
 | 9:48  | 5      | Bouton "Voir"                         |                                                     |                                            |
-| 9:54  | 7      |                                       |                                                     |                                            |
-|       | 6      |                                       |                                                     |                                            |
+| 9:54  | 6      | Habillage du formulaire               | Les `col` et `row` sur bootstrap                    | Documentation                              |
+| 10:17 | 7      |                                       |                                                     |                                            |
 |       | 6      |                                       |                                                     |                                            |
 
 

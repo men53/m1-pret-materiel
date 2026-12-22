@@ -34,7 +34,7 @@ Une ligne par étape, remplie pendant le travail.
 | :---- | :----- | :---------------------------------- | :-------------------------------------------------- | :------------------- |
 | 23:36 | 1      | Remplisage des trous                | Na pas pu repondre a la question du "meta viewport" | Recherche sur google |
 | 24:02 | 2      | Creation et corection du formulaire |                                                     |                      |
-|       | 3      |                                     |                                                     |                      |
+| 24:17 | 3      |                                     |                                                     |                      |
 |       | 4      |                                     |                                                     |                      |
 |       | 5      |                                     |                                                     |                      |
 |       | 6      |                                     |                                                     |                      |
@@ -63,10 +63,10 @@ Un bloc par échange. Si aucune IA n'est utilisée, écrivez « aucun usage » e
 
 ### Échange n° 1
 
-- **Partie / niveau** :  
-- **Essai seul avant le prompt** (durée, résultat) :  
-- **Prompt envoyé** :  
-- **Réponse retenue** (résumé) :  
+- **Partie / niveau** : 3 / 2
+- **Essai seul avant le prompt** (durée, résultat) : 15 min  
+- **Prompt envoyé** : Pourquoi le menu burger ne fonctionne pas.
+- **Réponse retenue** (résumé) :  Il faut importer le fichier bootsrap.js.
 - **Réponse rejetée ou modifiée**, avec la raison :  
 - **Vérification effectuée** (documentation, test dans le navigateur, validateur) :  
 - **Apprentissage** (une phrase, avec vos mots) :

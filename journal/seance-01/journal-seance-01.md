@@ -36,8 +36,11 @@ Une ligne par étape, remplie pendant le travail.
 | 24:02 | 2      | Creation et corection du formulaire   |                                                     |                                            |
 | 9:00  | 3      | Habillage du navBar                   | Familiarisation avec Bootstrap                      | Lire la documentation et video sur Youtube |
 | 9:30  | 4      | Mise en page et Habillage de la table |                                                     |                                            |
-| 9:48  | 5      |                                       |                                                     |                                            |
+| 9:48  | 5      | Bouton "Voir"                         |                                                     |                                            |
+| 9:54  | 7      |                                       |                                                     |                                            |
 |       | 6      |                                       |                                                     |                                            |
+|       | 6      |                                       |                                                     |                                            |
+
 
 ### Questions posées par le TP
 

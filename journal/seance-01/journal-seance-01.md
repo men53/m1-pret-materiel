@@ -30,14 +30,14 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 Une ligne par étape, remplie pendant le travail.
 
-| Heure | Partie | Actions réalisées                   | Difficulté rencontrée                               | Solution trouvée     |
-| :---- | :----- | :---------------------------------- | :-------------------------------------------------- | :------------------- |
-| 23:36 | 1      | Remplisage des trous                | Na pas pu repondre a la question du "meta viewport" | Recherche sur google |
-| 24:02 | 2      | Creation et corection du formulaire |                                                     |                      |
-| 24:17 | 3      |                                     |                                                     |                      |
-|       | 4      |                                     |                                                     |                      |
-|       | 5      |                                     |                                                     |                      |
-|       | 6      |                                     |                                                     |                      |
+| Heure | Partie | Actions réalisées                     | Difficulté rencontrée                               | Solution trouvée                           |
+| :---- | :----- | :------------------------------------ | :-------------------------------------------------- | :----------------------------------------- |
+| 23:36 | 1      | Remplisage des trous                  | Na pas pu repondre a la question du "meta viewport" | Recherche sur google                       |
+| 24:02 | 2      | Creation et corection du formulaire   |                                                     |                                            |
+| 9:00  | 3      | Habillage du navBar                   | Familiarisation avec Bootstrap                      | Lire la documentation et video sur Youtube |
+| 9:30  | 4      | Mise en page et Habillage de la table |                                                     |                                            |
+| 9:48  | 5      |                                       |                                                     |                                            |
+|       | 6      |                                       |                                                     |                                            |
 
 ### Questions posées par le TP
 

@@ -44,46 +44,49 @@
   </nav>
 
   <main class="container text-center mt-10 w-100 my-9">
+    <div class="card mt-4">
+      <div class="card-body p-6">
+        <h2>Nouveau prêt</h2>
+        <form action="#" method="post">
+          <div class="d-flex flex-column gap-5">
+            <div class="form-field">
+              <label for="emprunteur">Nom de l'emprunteur</label>
+              <input class="form-control" type="text" id="emprunteur" name="emprunteur" required />
+            </div>
 
-    <h2>Nouveau prêt</h2>
-    <form action="#" method="post">
-      <div class="d-flex flex-column gap-5">
-        <div class="form-field">
-          <label for="emprunteur">Nom de l'emprunteur</label>
-          <input class="form-control" type="text" id="emprunteur" name="emprunteur" required />
-        </div>
+            <div class="form-field">
+              <label for="email">E-mail</label>
+              <input class="form-control" type="email" id="email" name="email" required />
+            </div>
+            <div class="form-field">
+              <label for="equipement">Équipement</label>
+              <select class="form-control" id="equipement" name="equipement">
+                <option value="VP-001">Vidéoprojecteur</option>
+                <option value="VP-002">PC</option>
+                <option value="VP-003">Souris</option>
+                <option value="VP-004">Clavier</option>
+              </select>
+            </div>
+            <div class="row g-5">
+              <div class="md:col form-field">
+                <label for="date_sortie">Date de sortie</label>
+                <input class="form-control" type="date" id="date_sortie" name="date_sortie" required />
+              </div>
 
-        <div class="form-field">
-          <label for="email">E-mail</label>
-          <input class="form-control" type="email" id="email" name="email" required />
-        </div>
-        <div class="form-field">
-          <label for="equipement">Équipement</label>
-          <select class="form-control" id="equipement" name="equipement">
-            <option value="VP-001">Vidéoprojecteur</option>
-            <option value="VP-002">PC</option>
-            <option value="VP-003">Souris</option>
-            <option value="VP-004">Clavier</option>
-          </select>
-        </div>
-        <div class="row g-5">
-          <div class="md:col form-field">
-            <label for="date_sortie">Date de sortie</label>
-            <input class="form-control" type="date" id="date_sortie" name="date_sortie" required />
+              <div class="md:col form-field">
+                <label for="date_retour">Retour prévu</label>
+                <input class="form-control" type="date" id="date_retour" name="date_retour" required />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="remarques">Remarques</label>
+              <textarea class="form-control" id="remarques" name="remarques" rows="3"></textarea>
+            </div>
+            <button class="btn-solid theme-success" type="submit">Enregistrer le prêt</button>
           </div>
-
-          <div class="md:col form-field">
-            <label for="date_retour">Retour prévu</label>
-            <input class="form-control" type="date" id="date_retour" name="date_retour" required />
-          </div>
-        </div>
-        <div class="form-field">
-          <label for="remarques">Remarques</label>
-          <textarea class="form-control" id="remarques" name="remarques" rows="3"></textarea>
-        </div>
-        <button class="btn btn-lg" type="submit">Enregistrer le prêt</button>
+        </form>
       </div>
-    </form>
+    </div>
 
   </main>
 

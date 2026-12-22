@@ -40,7 +40,9 @@ Une ligne par étape, remplie pendant le travail.
 | 9:54  | 3      | Habillage du formulaire                         | Les `col` et `row` sur bootstrap                    | Documentation                              |
 | 10:17 | 3      | Footer avec text discret et separer du contenue |                                                     |                                            |
 | 10:27 | 4      | Capture                                         |                                                     |                                            |
-| 14:39 | 4      |                                                 |                                                     |                                            |
+| 15:13 | 5      | Changement des boutton en lien                  |                                                     |                                            |
+| 15:13 | 5      | Modification de `details.html`                  | Utlisation de bootsrap                              |                                            |
+
 
 ### Questions posées par le TP
 

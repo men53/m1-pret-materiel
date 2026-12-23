@@ -3,6 +3,9 @@ require __DIR__ . '/inc/db.php';
 
 $pdo = connecter();
 $equipements = $pdo->query('SELECT * FROM equipements WHERE etat = "Disponible" ORDER BY reference')->fetchAll();
+$id = (int) ($_GET['equipement'] ?? 0);
+
+
 $insert = $pdo->prepare("INSERT INTO prets (equipement_id, emprunteur, email, date_sortie, date_retour_prevue, date_retour_effective, remarques) 
                         VALUES (:equipement_id, :emprunteur, :email, :date_sortie, :date_retour_prevue, :date_retour_effective, :remarques)");
 if ($_SERVER['REQUEST_METHOD'] === "POST") {
@@ -82,7 +85,9 @@ if ($_SERVER['REQUEST_METHOD'] === "POST") {
               <label for="equipement">Équipement</label>
               <select class="form-control" id="equipement" name="equipement_id">
                 <?php foreach ($equipements as $req): ?>
-                  <option value="<?= (int) $req['id'] ?>"><?= htmlspecialchars($req['designation']) ?></option>
+                  <option <?= (int) $req['id'] === (int) $id ? 'selected' : '' ?> value="<?= (int) $req['id'] ?>">
+                    <?= htmlspecialchars($req['designation']) ?>
+                  </option>
                 <?php endforeach; ?>
               </select>
             </div>

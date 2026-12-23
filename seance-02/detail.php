@@ -43,7 +43,7 @@ $equipements = $sql->fetch();
                             <a class="nav-link active" aria-current="page" href="liste.php">Équipements</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="formulaire.php">Nouveau prêt</a>
+                            <a class="nav-link" href="formulaire.php?equipement=<?= (int) $id ?>">Nouveau prêt</a>
                         </li>
                     </ul>
                 </div>
@@ -63,7 +63,7 @@ $equipements = $sql->fetch();
 
                     <p class="fg-3 mt-2 mb-6">Salle B12 · acheté en 2023</p>
 
-                    <a class="btn-solid theme-success btn-lg w-100" href="formulaire.php">Emprunter</a>
+                    <a class="btn-solid theme-success btn-lg w-100" href="formulaire.php?equipement=<?= (int) $id ?>">Emprunter</a>
 
                     <h2 class="fs-lg mt-8 mb-3">Historique des prêts</h2>
                     <ul class="list-group">

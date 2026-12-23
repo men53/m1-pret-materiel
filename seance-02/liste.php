@@ -67,7 +67,9 @@ $equipements = $pdo->query('SELECT * FROM equipements ORDER BY reference')->fetc
             <td><?= htmlspecialchars($eq['reference']) ?></td>
             <td><?= htmlspecialchars($eq['designation']) ?></td>
             <td><?= htmlspecialchars($eq['etat']) ?></td>
-            <td><a class="btn-outline theme-primary" href="detail.php?id=<?= (int) $eq['id'] ?>">Voir</a></td>
+            <!-- <td><a class="btn-outline theme-primary disabled"  href="detail.php?id=<?= (int) $eq['id'] ?>">Voir</a></td> -->
+            <td><a class="btn-outline theme-primary <?= $eq['etat'] === 'Disponible' ? '' : 'disabled' ?>"  href="detail.php?id=<?= (int) $eq['id'] ?>">Voir</a></td>
+
           </tr>
         <?php endforeach; ?>
       </tbody>

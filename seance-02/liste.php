@@ -1,3 +1,10 @@
+<?php
+require __DIR__ . '/inc/db.php';
+
+$pdo = connecter();
+$equipements = $pdo->query('SELECT * FROM equipements ORDER BY reference')->fetchAll();
+?>
+
 <!doctype html>
 <html lang="eng" data-bs-theme="dark">
 
@@ -55,30 +62,14 @@
         </tr>
       </thead>
       <tbody>
-        <tr>
-          <td>VP-001</td>
-          <td>Vidéoprojecteur</td>
-          <td>Prêté</td>
-          <td><a class="btn-outline theme-primary" href="details.php">Voir</a></td>
-        </tr>
-        <tr>
-          <td>PC-001</td>
-          <td>PC</td>
-          <td>Disponible</td>
-          <td><a class="btn-outline theme-primary" href="details.php">Voir</a></td>
-        </tr>
-        <tr>
-          <td>SR-003</td>
-          <td>Souris</td>
-          <td>Disponible</td>
-          <td><a class="btn-outline theme-primary" href="details.php">Voir</a></td>
-        </tr>
-        <tr>
-          <td>CL-004</td>
-          <td>Clavier</td>
-          <td>En panne</td>
-          <td><a class="btn-outline theme-primary" href="details.php">Voir</a></td>
-        </tr>
+        <?php foreach ($equipements as $eq): ?>
+          <tr>
+            <td><?= htmlspecialchars($eq['reference']) ?></td>
+            <td><?= htmlspecialchars($eq['designation']) ?></td>
+            <td><?= htmlspecialchars($eq['etat']) ?></td>
+            <td><a class="btn-outline theme-primary" href="detail.php?id=<?= (int) $eq['id'] ?>">Voir</a></td>
+          </tr>
+        <?php endforeach; ?>
       </tbody>
     </table>
   </div>

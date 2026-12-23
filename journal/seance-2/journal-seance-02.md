@@ -29,18 +29,18 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 ## 2. Journal des étapes
 
-| Heure | Partie | Actions réalisées                      | Difficulté rencontrée | Solution trouvée |
-| ----- | ------ | -------------------------------------- | --------------------- | ---------------- |
-| 15:00 | 1      | Mise en place                          |                       |                  |
-| 15:14 | 2      | Schema.sql et connexion base de donnes |                       |                  |
-| 15:26 | 3      | Remplisage des trou                    | Syntax sql            |                  |
-|       | 4      |                                        |                       |                  |
-|       | 5      |                                        |                       |                  |
-|       | 6      |                                        |                       |                  |
-|       | 7      |                                        |                       |                  |
+| Heure | Partie | Actions réalisées                      | Difficulté rencontrée                                                                     | Solution trouvée |
+| ----- | ------ | -------------------------------------- | ----------------------------------------------------------------------------------------- | ---------------- |
+| 15:00 | 0      | Mise en place                          |                                                                                           |                  |
+| 15:14 | 2      | Schema.sql et connexion base de donnes |                                                                                           |                  |
+| 15:26 | 2      | Remplisage des trou                    | Syntax sql                                                                                |                  |
+| 16:46 | 2      | Liste.php rendu dynamique avec la base | Pas su repondre a la question sur la difference entre `<?php echo ... ?>` et `<?= ... ?>` |                  |
+|       | 5      |                                        |                                                                                           |                  |
+|       | 6      |                                        |                                                                                           |                  |
+|       | 7      |                                        |                                                                                           |                  |
 
 ### Questions posées par le TP
-
+`<?php echo ... ?>`
 **Partie 1 : quelle différence de comportement entre `php init.php` lancé une première fois et une seconde fois ? Quel rôle joue `PDO::ERRMODE_EXCEPTION` ? Pourquoi le fichier `.sqlite` n'est-il pas versionné ?**
 
 > Réponse : La differecne c'est que la premiere fois si la base existe deja il ne la recree plus.
@@ -49,7 +49,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 **Partie 2 : quelle différence entre `<?= ... ?>` et `<?php echo ... ?>` ? Pourquoi `(int)` devant `$eq['id']` ?**
 
-> Réponse :
+> Réponse : `<?= ... ?>` est un raccourci de  `<?php echo ... ?>`
 
 **Partie 3 : que se passe-t-il à l'actualisation (F5) après un enregistrement ? Le résultat serait-il le même sans redirection ?**
 

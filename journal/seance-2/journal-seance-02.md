@@ -29,15 +29,15 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 ## 2. Journal des étapes
 
-| Heure | Partie | Actions réalisées                      | Difficulté rencontrée                                                                     | Solution trouvée |
-| ----- | ------ | -------------------------------------- | ----------------------------------------------------------------------------------------- | ---------------- |
-| 15:00 | 0      | Mise en place                          |                                                                                           |                  |
-| 15:14 | 2      | Schema.sql et connexion base de donnes |                                                                                           |                  |
-| 15:26 | 2      | Remplisage des trou                    | Syntax sql                                                                                |                  |
-| 16:46 | 2      | Liste.php rendu dynamique avec la base | Pas su repondre a la question sur la difference entre `<?php echo ... ?>` et `<?= ... ?>` |                  |
-|       | 5      |                                        |                                                                                           |                  |
-|       | 6      |                                        |                                                                                           |                  |
-|       | 7      |                                        |                                                                                           |                  |
+| Heure | Partie | Actions réalisées                                       | Difficulté rencontrée                                                                     | Solution trouvée |
+| ----- | ------ | ------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ---------------- |
+| 15:00 | 0      | Mise en place                                           |                                                                                           |                  |
+| 15:14 | 2      | Schema.sql et connexion base de donnes                  |                                                                                           |                  |
+| 15:26 | 2      | Remplisage des trou                                     | Syntax sql                                                                                |                  |
+| 16:46 | 2      | Liste.php rendu dynamique avec la base                  | Pas su repondre a la question sur la difference entre `<?php echo ... ?>` et `<?= ... ?>` |                  |
+|       | 3      | Les etapes 1 ,2 et 3 du cahier des charge formlaire.php | Sur les requette pdo                                                                      | Demande a une IA |
+|       | 6      |                                                         |                                                                                           |                  |
+|       | 7      |                                                         |                                                                                           |                  |
 
 ### Questions posées par le TP
 `<?php echo ... ?>`

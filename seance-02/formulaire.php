@@ -3,6 +3,19 @@ require __DIR__ . '/inc/db.php';
 
 $pdo = connecter();
 $equipements = $pdo->query('SELECT * FROM equipements WHERE etat = "Disponible" ORDER BY reference')->fetchAll();
+$insert = $pdo->prepare("INSERT INTO prets (equipement_id, emprunteur, email, date_sortie, date_retour_prevue, date_retour_effective, remarques) 
+                        VALUES (:equipement_id, :emprunteur, :email, :date_sortie, :date_retour_prevue, :date_retour_effective, :remarques)");
+if ($_SERVER['REQUEST_METHOD'] === "POST") {
+  $insert->execute([
+    'equipement_id'       => $_POST['equipement_id'],
+    'emprunteur'          => $_POST['emprunteur'],
+    'email'               => $_POST['email'],
+    'date_sortie'         => $_POST['date_sortie'],
+    'date_retour_prevue'  => $_POST['date_retour_prevue'],
+    'remarques'           => $_POST['remarques'],
+
+  ]);
+}
 ?>
 
 <!doctype html>
@@ -67,8 +80,8 @@ $equipements = $pdo->query('SELECT * FROM equipements WHERE etat = "Disponible" 
             </div>
             <div class="form-field">
               <label for="equipement">Équipement</label>
-              <select class="form-control" id="equipement" name="equipement">
-                <?php foreach($equipements as $req): ?>
+              <select class="form-control" id="equipement" name="equipement_id">
+                <?php foreach ($equipements as $req): ?>
                   <option value="<?= (int) $req['id'] ?>"><?= htmlspecialchars($req['designation']) ?></option>
                 <?php endforeach; ?>
               </select>
@@ -81,7 +94,7 @@ $equipements = $pdo->query('SELECT * FROM equipements WHERE etat = "Disponible" 
 
               <div class="md:col form-field">
                 <label for="date_retour">Retour prévu</label>
-                <input class="form-control" type="date" id="date_retour" name="date_retour" required />
+                <input class="form-control" type="date" id="date_retour" name="date_retour_prevue" required />
               </div>
             </div>
             <div class="form-field">

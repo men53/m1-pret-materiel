@@ -29,15 +29,15 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 
 ## 2. Journal des étapes
 
-| Heure | Partie | Actions réalisées | Difficulté rencontrée | Solution trouvée |
-| ----- | ------ | ----------------- | --------------------- | ---------------- |
-| 15:00 | 1      | Mise en place     |                       |                  |
-|       | 2      |                   |                       |                  |
-|       | 3      |                   |                       |                  |
-|       | 4      |                   |                       |                  |
-|       | 5      |                   |                       |                  |
-|       | 6      |                   |                       |                  |
-|       | 7      |                   |                       |                  |
+| Heure | Partie | Actions réalisées                      | Difficulté rencontrée | Solution trouvée |
+| ----- | ------ | -------------------------------------- | --------------------- | ---------------- |
+| 15:00 | 1      | Mise en place                          |                       |                  |
+| 15:14 | 2      | Schema.sql et connexion base de donnes |                       |                  |
+|       | 3      |                                        |                       |                  |
+|       | 4      |                                        |                       |                  |
+|       | 5      |                                        |                       |                  |
+|       | 6      |                                        |                       |                  |
+|       | 7      |                                        |                       |                  |
 
 ### Questions posées par le TP
 

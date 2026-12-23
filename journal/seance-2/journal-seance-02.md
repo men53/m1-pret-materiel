@@ -33,7 +33,7 @@ Auto-évaluation de départ : cochez le niveau perçu, de 1 (jamais fait) à 4 (
 | ----- | ------ | -------------------------------------- | --------------------- | ---------------- |
 | 15:00 | 1      | Mise en place                          |                       |                  |
 | 15:14 | 2      | Schema.sql et connexion base de donnes |                       |                  |
-|       | 3      |                                        |                       |                  |
+| 15:26 | 3      | Remplisage des trou                    | Syntax sql            |                  |
 |       | 4      |                                        |                       |                  |
 |       | 5      |                                        |                       |                  |
 |       | 6      |                                        |                       |                  |

@@ -1,3 +1,12 @@
+<?php
+require __DIR__ . '/inc/db.php';
+
+$pdo    = connecter();
+$id     = (int) ($_GET['id'] ?? 0);
+$sql    = $pdo->prepare('SELECT * FROM equipements WHERE id = :id ORDER BY reference');
+$sql->execute(['id' => $id]);
+$equipements = $sql->fetch();
+?>
 <!doctype html>
 <html lang="fr" data-bs-theme="dark">
 
@@ -44,31 +53,32 @@
 
     <main class="container my-9 flex-grow-1">
         <a href="liste.php" class="text-decoration-none">← Retour à la liste</a>
+        <?php if ($equipements): ?>
+            <div class="card mt-4 shadow">
+                <div class="card-body p-6">
+                    <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+                        <h1 class="fs-2xl m-0"><?= $equipements['designation'] ?></h1>
+                        <span class="badge badge-subtle theme-success rounded-pill"><?= $equipements['etat'] ?></span>
+                    </div>
 
-        <div class="card mt-4 shadow">
-            <div class="card-body p-6">
-                <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
-                    <h1 class="fs-2xl m-0">VP-001 Vidéoprojecteur</h1>
-                    <span class="badge badge-subtle theme-success rounded-pill">Disponible</span>
+                    <p class="fg-3 mt-2 mb-6">Salle B12 · acheté en 2023</p>
+
+                    <a class="btn-solid theme-success btn-lg w-100" href="formulaire.php">Emprunter</a>
+
+                    <h2 class="fs-lg mt-8 mb-3">Historique des prêts</h2>
+                    <ul class="list-group">
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>Rakoto</span>
+                            <span class="fg-3">12/11 → 14/11</span>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>Rasoa</span>
+                            <span class="fg-3">03/11 → 05/11</span>
+                        </li>
+                    </ul>
                 </div>
-
-                <p class="fg-3 mt-2 mb-6">Salle B12 · acheté en 2023</p>
-
-                <a class="btn-solid theme-success btn-lg w-100" href="formulaire.php">Emprunter</a>
-
-                <h2 class="fs-lg mt-8 mb-3">Historique des prêts</h2>
-                <ul class="list-group">
-                    <li class="list-group-item d-flex justify-content-between">
-                        <span>Rakoto</span>
-                        <span class="fg-3">12/11 → 14/11</span>
-                    </li>
-                    <li class="list-group-item d-flex justify-content-between">
-                        <span>Rasoa</span>
-                        <span class="fg-3">03/11 → 05/11</span>
-                    </li>
-                </ul>
             </div>
-        </div>
+        <?php endif; ?>
     </main>
 
     <footer class="text-center fg-4 py-4">
